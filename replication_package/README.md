@@ -11,6 +11,10 @@ This directory is the frozen replication interface for the manuscript. It packag
 
 Use the concept DOI when citing the evolving public release series. For an exact frozen version, use the version-specific DOI shown on the matching Zenodo version page for the tagged release you use.
 
+## Terminology: `dosage` = duration
+
+The frozen model outputs and variable names in this package use **`dosage`** for the cumulative-confinement treatment channel, operationalized as **`total_days_incarcerated`**. The manuscript refers to this same channel as **duration**. The two are interchangeable: wherever the readout memo, estimate tables, or interaction terms (for example `adolescent_x_dosage_v1`) read *dosage*, the paper reads *duration*. No estimates differ; only the label was updated in the manuscript. The same applies to `Timing C: age_at_first_exposure`, which the paper discusses as the continuous developmental-timing channel.
+
 ## Contents
 
 - `codebook/`: schema, measurement, and coding references.
